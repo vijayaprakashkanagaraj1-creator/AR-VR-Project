@@ -136,3 +136,11 @@ crashlytics-build.properties
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+VirtualDressingRoom/[Ll]ibrary/
+VirtualDressingRoom/[Tt]emp/
+VirtualDressingRoom/[Oo]bj/
+VirtualDressingRoom/[Bb]uild/
+VirtualDressingRoom/[Bb]uilds/
+VirtualDressingRoom/[Ll]ogs/
+VirtualDressingRoom/[Uu]ser[Ss]ettings/
+VirtualDressingRoom/[Mm]emoryCaptures/

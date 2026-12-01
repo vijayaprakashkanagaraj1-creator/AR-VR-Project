@@ -1,0 +1,251 @@
+fileFormatVersion: 2
+guid: 658b4e913a39e2f4d969ae63136dc37e
+ModelImporter:
+  serializedVersion: 24300
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Avatar_Eyes
+    second: {fileID: 2100000, guid: ead8e6707b9b24544a65211ad00434c7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Avatar_Hair
+    second: {fileID: 2100000, guid: 55420f11b17fbf6418769af22b54e02c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Avatar_Skin
+    second: {fileID: 2100000, guid: 285178843168b954995c570d4772d0eb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Innerwear_Band_Mat
+    second: {fileID: 2100000, guid: cc4b3f017bd3b6741a07582f74909b20, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Innerwear_Shorts_Mat
+    second: {fileID: 2100000, guid: acf08192ae8674548ab52c83b073a6a5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Innerwear_Vest_Mat
+    second: {fileID: 2100000, guid: c162c98428ee7b44fb334b6e85935888, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Outfit1_Collar_Mat
+    second: {fileID: 2100000, guid: ed315bd3172925746bb7447a176ab84f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Outfit1_Jeans_Mat
+    second: {fileID: 2100000, guid: 570a341a42ee2e94aa3f3e40ecc7ce1d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Outfit1_Shoe_Mat
+    second: {fileID: 2100000, guid: d4d6662ab320ed34d8e7ce971fed9da3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Outfit1_Sole_Mat
+    second: {fileID: 2100000, guid: 5a34e4bc54a73454f873d84a5d895e92, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Outfit1_TShirt_Mat
+    second: {fileID: 2100000, guid: 8a6c0fe79277e93498464f52c0d4d1e2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Outfit2_Belt_Mat
+    second: {fileID: 2100000, guid: 68024e24cb6512646a69c08aa97a555f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Outfit2_Buckle_Mat
+    second: {fileID: 2100000, guid: ebf4e2bbb8b430f49a02f178669ac364, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Outfit2_Button_Mat
+    second: {fileID: 2100000, guid: 0ea40842fd79d914eb0f43ebc81dca4b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Outfit2_Shirt_Mat
+    second: {fileID: 2100000, guid: 4be1c7ab28a20714daa7c8cf1ae06e98, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Outfit2_Shoe_Mat
+    second: {fileID: 2100000, guid: 9679259dae13a6743b356e8ac7f776e2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Outfit2_Trousers_Mat
+    second: {fileID: 2100000, guid: 7b6554870a286824d87bf984bc7e8a60, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Outfit3_GoldTrim_Mat
+    second: {fileID: 2100000, guid: 5724957f6bab7f34d84d27dc156697b8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Outfit3_Kurta_Mat
+    second: {fileID: 2100000, guid: ddba313987a56614ca6ed7a9030733fe, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Outfit3_Loafer_Mat
+    second: {fileID: 2100000, guid: c7c62182e8d5e684cac55c9ce84c1d1f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Outfit3_Trousers_Mat
+    second: {fileID: 2100000, guid: e1eb2f4a237243b4caec59976dd0062b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OutfitXL_Collar_Mat
+    second: {fileID: 2100000, guid: 9762e15b398290940896a403259200d6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OutfitXL_Pants_Mat
+    second: {fileID: 2100000, guid: 581f9a2984cfe884eac8535926708183, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OutfitXL_Shoe_Mat
+    second: {fileID: 2100000, guid: 4cbc5c2762f34624890129840076d85e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OutfitXL_Sole_Mat
+    second: {fileID: 2100000, guid: f30e7ca2703974049ba013a78bc35e66, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OutfitXL_Top_Mat
+    second: {fileID: 2100000, guid: ec9660edc2d6a194eb144518caf6c985, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Studio_Backdrop_Mat
+    second: {fileID: 2100000, guid: 0aa259bea1c09a544898e1bd2adad6f9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Studio_Podium_Mat
+    second: {fileID: 2100000, guid: fea5002e5bf7a1342a87e87503bfd795, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
