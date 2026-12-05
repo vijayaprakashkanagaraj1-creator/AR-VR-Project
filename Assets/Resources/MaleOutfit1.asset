@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 64192a8731a594adaa28da65ed68a013, type: 3}
+  m_Name: MaleOutfit1
+  m_EditorClassIdentifier: 
+  equippedAssetIds:
+  - AvatarBase/recmDqoKYpEG1TQV
+  - AvatarBase/recmdZ4c4ENEO817
+  - AvatarBase/rec8rmVwUelN6ikDw
+  - AvatarBase/rec7TIb2dkM125D6k
+  - AvatarBase/recBiIYOL9QuLNMqq
+  - AvatarEyes/recme09FGV50gdvv
+  - Flair/recnT8NqYQEpDvtdI
+  - Flair/rec77MkRoHD28riKs
+  - WardrobeGear/recTNxVJz1lKOw1qV
+  - WardrobeGear/rec8qpkbTPHRtSXlC
+  - WardrobeGear/b7a46051fd012ecf
+  - WardrobeGear/0afd6330787bf2a2
+  - WardrobeGear/9d4d773c4e5c16ea
+  serializedColors:
+    keys:
+    - unified-skin
+    - gear-hairBase
+    - gear-hairR
+    - gear-hairG
+    - gear-hairB
+    - gear-eyebrowsBase
+    - gear-eyebrowsR
+    - gear-eyebrowsG
+    - gear-eyebrowsB
+    values:
+    - {r: 0.7411765, g: 0.61960787, b: 0.49019608, a: 1}
+    - {r: 0.047058824, g: 0.047058824, b: 0.047058824, a: 1}
+    - {r: 0.0627451, g: 0.05882353, b: 0.0627451, a: 1}
+    - {r: 0.07450981, g: 0.07450981, b: 0.078431375, a: 1}
+    - {r: 0, g: 0, b: 0, a: 1}
+    - {r: 0.36862746, g: 0.2627451, b: 0, a: 1}
+    - {r: 0.36862746, g: 0.2627451, b: 0, a: 1}
+    - {r: 0.36862746, g: 0.2627451, b: 0, a: 1}
+    - {r: 0.36862746, g: 0.2627451, b: 0, a: 1}
+  serializedBodyAttributes:
+    keys:
+    - WeightLegs
+    - WeightUpperTorso
+    - WeightHeadNeck
+    - ShoulderSize
+    - WeightArms
+    - Waist
+    - WeightLowerTorso
+    - HipSize
+    - Belly
+    values:
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+  serializedTattooIds:
+    keys: []
+    values: []
+  HeadshotTexture: {fileID: 0}
+  HeadshotPath: 
