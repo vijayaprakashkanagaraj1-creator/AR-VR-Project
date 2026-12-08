@@ -1,0 +1,41 @@
+{
+  "JsonVersion": "2-0-0",
+  "equippedAssetIds": [
+    "AvatarBase/recmDqoKYpEG1TQV",
+    "AvatarBase/recmdZ4c4ENEO817",
+    "AvatarBase/rec8rmVwUelN6ikDw",
+    "AvatarBase/rec7TIb2dkM125D6k",
+    "AvatarBase/recBiIYOL9QuLNMqq",
+    "AvatarEyes/recme09FGV50gdvv",
+    "Flair/recnT8NqYQEpDvtdI",
+    "Flair/rec77MkRoHD28riKs",
+    "WardrobeGear/recTNxVJz1lKOw1qV",
+    "WardrobeGear/rec8qpkbTPHRtSXlC",
+    "WardrobeGear/976d13497f65ae04",
+    "WardrobeGear/ba7383afc44bfe0d",
+    "WardrobeGear/9677fa88aa645dfc"
+  ],
+  "colors": {
+    "unified-skin": { "r": 0.7411765, "g": 0.61960787, "b": 0.49019608, "a": 1.0 },
+    "gear-hairBase": { "r": 0.047058824, "g": 0.047058824, "b": 0.047058824, "a": 1.0 },
+    "gear-hairR": { "r": 0.0627451, "g": 0.05882353, "b": 0.0627451, "a": 1.0 },
+    "gear-hairG": { "r": 0.07450981, "g": 0.07450981, "b": 0.078431375, "a": 1.0 },
+    "gear-hairB": { "r": 0.0, "g": 0.0, "b": 0.0, "a": 1.0 },
+    "gear-eyebrowsBase": { "r": 0.36862746, "g": 0.2627451, "b": 0.0, "a": 1.0 },
+    "gear-eyebrowsR": { "r": 0.36862746, "g": 0.2627451, "b": 0.0, "a": 1.0 },
+    "gear-eyebrowsG": { "r": 0.36862746, "g": 0.2627451, "b": 0.0, "a": 1.0 },
+    "gear-eyebrowsB": { "r": 0.36862746, "g": 0.2627451, "b": 0.0, "a": 1.0 }
+  },
+  "bodyAttributes": {
+    "WeightArms": 0.0,
+    "WeightHeadNeck": 0.0,
+    "WeightLegs": 0.0,
+    "WeightLowerTorso": 0.0,
+    "WeightUpperTorso": 0.0,
+    "Belly": 0.0,
+    "Waist": 0.0,
+    "ShoulderSize": 0.0,
+    "HipSize": 0.0
+  },
+  "equippedTattooIds": {}
+}
